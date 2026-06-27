@@ -5,11 +5,14 @@
 <a href="https://pokemon-stalactite.fr/">
   <img src="https://img.shields.io/badge/🌐_Website-pokemon--stalactite.fr-2EA3F2?style=for-the-badge&logoColor=white" />
 </a>
-<a href="#">
+<a href="https://discord.gg/44uvRcuSuq">
   <img src="https://img.shields.io/badge/Discord-Join_the_community-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
-<a href="#">
+<a href="https://x.com/Yusiki_1">
   <img src="https://img.shields.io/badge/X-Follow_along-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://www.youtube.com/@Yusiki_">
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
 <img src="https://img.shields.io/badge/Status-In_Development-yellow?style=for-the-badge" />
 
@@ -125,11 +128,14 @@ The best ways to follow along or help out right now:
 <a href="https://pokemon-stalactite.fr/">
   <img src="https://img.shields.io/badge/Website-2EA3F2?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="#">
+<a href="https://discord.gg/44uvRcuSuq">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
-<a href="#">
+<a href="https://x.com/Yusiki_1">
   <img src="https://img.shields.io/badge/X%20%2F%20Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://www.youtube.com/@Yusiki_">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
 
 </div>
